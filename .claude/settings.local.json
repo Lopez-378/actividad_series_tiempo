@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import json,sys; nb=json.load\\(sys.stdin\\); print\\('Total cells:', len\\(nb['cells']\\)\\); [print\\(f'Cell {i} \\({c[\\\\\"cell_type\\\\\"]}\\):', ''.join\\(c['source']\\)[:200]\\) for i,c in enumerate\\(nb['cells'][:30]\\)]\")"
+    ]
+  }
+}
